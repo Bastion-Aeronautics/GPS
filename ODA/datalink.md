@@ -3,8 +3,8 @@
 |-|-|-|
 | 1   | Scan Period | The amount of ticks this radar takes to transmit all targets |
 | 2   | Max Range | The max range this radar can see out to |
-| 3   | Left Scan Bound | The leftmost heading this radar can see |
-| 4   | Right Scan Bound | The rightmost heading this radar can see |
+| 3   | Radar X | Coordinate of the radar |
+| 4   | Radar Z | Coordinate of the radar |
 | 5   | Reserved |
 | 6   | Reserved |
 | 7   | Reserved |
@@ -18,11 +18,13 @@
 | 27 - 29  | x y z Target 7 |
 | 30 - 32  | x y z Target 8 |
 | | |
-| B1 | Target 1 exists |
-| B2 | Target 2 exists |
-| B3 | Target 3 exists |
-| B4 | Target 4 exists |
-| B5 | Target 5 exists |
-| B6 | Target 6 exists |
-| B7 | Target 7 exists |
-| B8 | Target 8 exists |
+| B1 | Radar exists and is active |
+| B2 | Transmitting |
+| B3 | Target 1 exists |
+| B4 | Target 2 exists |
+| B5 | Target 3 exists |
+| B6 | Target 4 exists |
+| B7 | Target 5 exists |
+| B8 | Target 6 exists |
+| B9 | Target 7 exists |
+| B10| Target 8 exists |
